@@ -1,0 +1,14 @@
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\bin\Debug\net9.0-windows\LowPassStudio.exe
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\bin\Debug\net9.0-windows\LowPassStudio.deps.json
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\bin\Debug\net9.0-windows\LowPassStudio.runtimeconfig.json
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\bin\Debug\net9.0-windows\LowPassStudio.dll
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\bin\Debug\net9.0-windows\LowPassStudio.pdb
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\obj\Debug\net9.0-windows\LowPassStudio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\obj\Debug\net9.0-windows\LowPassStudio.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\obj\Debug\net9.0-windows\LowPassStudio.AssemblyInfo.cs
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\obj\Debug\net9.0-windows\LowPassStudio.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\obj\Debug\net9.0-windows\LowPassStudio.dll
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\obj\Debug\net9.0-windows\refint\LowPassStudio.dll
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\obj\Debug\net9.0-windows\LowPassStudio.pdb
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\obj\Debug\net9.0-windows\LowPassStudio.genruntimeconfig.cache
+C:\Users\USER\Downloads\LowPass_基礎版 (1)\LowPass_基礎版\LowPassStudio\obj\Debug\net9.0-windows\ref\LowPassStudio.dll
